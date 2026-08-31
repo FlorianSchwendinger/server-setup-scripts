@@ -1,0 +1,14 @@
+name: Copy README
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  copy-readme:
+    runs-on: native
+    steps:
+      - uses: actions/checkout@v4
+      - run: cp README.md "$HOME/"
